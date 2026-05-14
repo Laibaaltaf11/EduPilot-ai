@@ -1,0 +1,13 @@
+crewai
+streamlit
+chromadb
+langchain
+langchain-google-genai
+google-generativeai
+pypdf
+python-dotenv
+fastapi
+uvicorn
+pydantic
+tenacity
+requests
